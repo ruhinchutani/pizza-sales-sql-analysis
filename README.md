@@ -1,2 +1,2 @@
 # pizza-sales-sql-analysis
-End-to-end SQL data analysis of a multi-table pizza retail database using MYSQL (joins, CTEs, subqueries, and window functions) to track cumulative revenue and product performance
+SQL analysis of a multi-table pizza sales database using MySQL (joins, subqueries and window functions) to track cumulative revenue and product performance.
